@@ -1,5 +1,171 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA CRAVE 1
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53646.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA CRAVE 2
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53647.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA CRAVE 3
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53648.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA CRAVE 4
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53649.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA FX
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53689.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA FXX
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53690.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA HBO 1
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53701.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA HBO 2
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53702.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA MOVIETIME
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53718.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA SILVER SCREEN CLASSICS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53745.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : CA TCM
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53797.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA ACTION
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53956.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA COMEDY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53959.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA DRAMA
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53961.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA FAMILY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53962.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA GREATS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53963.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA HITS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53964.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA PREMIERE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53965.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA SCI-FI
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53966.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA SELECT
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53958.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : UK SKY CINEMA THRILLER
+http://wickediptv.live/live/d4ee0bc989a05879/0000/53967.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US CINEMAX
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56276.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US CINEMAX ACTION
+http://wickediptv.live/live/d4ee0bc989a05879/0000/286643.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US CINEMAX ACTION WEST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/326776.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US CINEMAX CLASSICS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/226310.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US CINEMAX HITS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56277.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US CINEMAX HITS WEST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/326775.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US CINEMAX WEST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/326771.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US FLIX
+http://wickediptv.live/live/d4ee0bc989a05879/0000/287247.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US FMC
+http://wickediptv.live/live/d4ee0bc989a05879/0000/286645.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US FXM
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56284.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HALLMARK CHANNEL
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56286.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HALLMARK FAMILY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56287.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HALLMARK MYSTERY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56288.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HBO COMEDY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56290.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HBO DRAMA EAST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56293.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HBO EAST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56291.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HBO HITS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56289.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HBO MOVIES
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56294.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HDNET MOVIES
+http://wickediptv.live/live/d4ee0bc989a05879/0000/286644.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US HERSPHERE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/308226.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US INDIEPLEX
+http://wickediptv.live/live/d4ee0bc989a05879/0000/287245.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US LIFETIME
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56295.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US LIFETIME MOVIE NETWORK
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56296.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US MGM+
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56279.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US MGM+ DRIVE-IN
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56281.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US MGM+ HITS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56280.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US MGM+ MARQUEE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56282.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US MOVIESPHERE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/308225.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US MOVIESPHERE GOLD
+http://wickediptv.live/live/d4ee0bc989a05879/0000/341743.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SCREENPIX
+http://wickediptv.live/live/d4ee0bc989a05879/0000/254826.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SCREENPIX ACTION
+http://wickediptv.live/live/d4ee0bc989a05879/0000/271926.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SCREENPIX VOICES
+http://wickediptv.live/live/d4ee0bc989a05879/0000/254824.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SCREENPIX WESTERNS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/254825.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHO X BET
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56297.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME  NEXT
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56298.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME 2
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56299.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME EAST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56300.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME EXTREME
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56301.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME FAMILY ZONE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56302.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME SHOWCASE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56303.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME WEST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56304.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SHOWTIME WOMEN
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56305.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US SONY MOVIE CHANNEL
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56306.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ  ENCORE BLACK
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56307.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ CINEMA
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56308.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ COMEDY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56309.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ EAST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56310.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ EDGE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56311.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ ENCORE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56312.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ ENCORE ACTION
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56313.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ ENCORE CLASSICS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56314.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ ENCORE FAMILY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56315.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ ENCORE SUSPENSE
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56316.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ ENCORE WEST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56317.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ ENCORE WESTERNS
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56318.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ IN BLACK
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56319.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ KIDS & FAMILY
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56320.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US STARZ WEST
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56321.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US TCM
+http://wickediptv.live/live/d4ee0bc989a05879/0000/56323.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US THE MOVIE CHANNEL
+http://wickediptv.live/live/d4ee0bc989a05879/0000/251825.ts
+#EXTINF:-1 group-title="itsjustlikeabc",PM : US THE MOVIE CHANNEL EXTRA
+http://wickediptv.live/live/d4ee0bc989a05879/0000/251826.ts
+
+
 #EXTINF:-1 group-title="livinitup",Spartacus S01 E01
 https://livinitup.online:443/series/nmunoz25/8293047651/403195.mkv
 #EXTINF:-1 group-title="livinitup",Spartacus S01 E02
