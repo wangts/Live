@@ -1,5 +1,137 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="infinitavision",USA: HBO EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595731.ts
+#EXTINF:-1 group-title="infinitavision",USA: HBO WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595732.ts
+#EXTINF:-1 group-title="infinitavision",USA: HBO 2 EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595733.ts
+#EXTINF:-1 group-title="infinitavision",USA: HBO SIGNATURE EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595735.ts
+#EXTINF:-1 group-title="infinitavision",HBO SIGNATURE WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595736.ts
+#EXTINF:-1 group-title="infinitavision",USA: HBO ZONE EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595739.ts
+#EXTINF:-1 group-title="infinitavision",HBO ZONE WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595740.ts
+#EXTINF:-1 group-title="infinitavision",USA: HBO COMEDY EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595741.ts
+#EXTINF:-1 group-title="infinitavision",HBO COMEDY WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595742.ts
+#EXTINF:-1 group-title="infinitavision",USA: 5 STARMAX
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595743.ts
+#EXTINF:-1 group-title="infinitavision",USA: ACTIONMAX EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595744.ts
+#EXTINF:-1 group-title="infinitavision",USA: ACTIONMAX WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595745.ts
+#EXTINF:-1 group-title="infinitavision",USA: CINEMAX EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595746.ts
+#EXTINF:-1 group-title="infinitavision",USA: MOREMAX EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595748.ts
+#EXTINF:-1 group-title="infinitavision",USA: MOREMAX WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595749.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595754.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595755.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME 2 EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595756.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME 2 WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595757.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME EXTREME EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595758.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME EXTREME WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595759.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME FAMILY ZONE EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595760.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME FAMILY ZONE WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595761.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME NEXT EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595762.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME NEXT WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595763.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME SHOWCASE EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595764.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME SHOWCASE WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595765.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME WOMEN EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595766.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME WOMEN WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595767.ts
+#EXTINF:-1 group-title="infinitavision",USA: SHOWTIME BET EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595768.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595770.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595771.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ CINEMA EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595772.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ EDGE EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595776.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595779.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE ACTION EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595780.ts
+#EXTINF:-1 group-title="infinitavision",STARZ ENCORE ACTION WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595781.ts
+#EXTINF:-1 group-title="infinitavision",STARZ ENCORE BLACK EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595782.ts
+#EXTINF:-1 group-title="infinitavision",STARZ ENCORE BLACK WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595783.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE CLASSIC EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595784.ts
+#EXTINF:-1 group-title="infinitavision",STARZ ENCORE CLASSIC WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595785.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE FAMILY EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595786.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE FAMILY WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595787.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE SUSPENSE EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595788.ts
+#EXTINF:-1 group-title="infinitavision",STARZ ENCORE SUSPENSE WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595789.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE WESTERNS EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595790.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ ENCORE WESTERN WEST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595791.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ IN BLACK EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595792.ts
+#EXTINF:-1 group-title="infinitavision",USA: STARZ KIDS EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595794.ts
+#EXTINF:-1 group-title="infinitavision",USA: MGM+ HD
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595796.ts
+#EXTINF:-1 group-title="infinitavision",USA: MGM+ HITS HD
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595797.ts
+#EXTINF:-1 group-title="infinitavision",USA: MGM+ Marquee HD
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595798.ts
+#EXTINF:-1 group-title="infinitavision",USA: MGM+ Drive-In HD
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595799.ts
+#EXTINF:-1 group-title="infinitavision",USA: RETROPLEX EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595800.ts
+#EXTINF:-1 group-title="infinitavision",INDIEPLEX EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595802.ts
+#EXTINF:-1 group-title="infinitavision",MOVIEPLEX EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595804.ts
+#EXTINF:-1 group-title="infinitavision",ScreenPix Action US
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595806.ts
+#EXTINF:-1 group-title="infinitavision",ScreenPix US
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595807.ts
+#EXTINF:-1 group-title="infinitavision",ScreenPix Voices US
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595808.ts
+#EXTINF:-1 group-title="infinitavision",ScreenPix Westerns US
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595809.ts
+#EXTINF:-1 group-title="infinitavision",USA: THE MOVIE CHANNEL
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595810.ts
+#EXTINF:-1 group-title="infinitavision",USA: THE MOVIE CHANNEL XTRA
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595811.ts
+#EXTINF:-1 group-title="infinitavision",USA: SONY MOVIES
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595812.ts
+#EXTINF:-1 group-title="infinitavision",USA: HDNET MOVIES
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595813.ts
+#EXTINF:-1 group-title="infinitavision",USA: TCM EAST
+http://infinitavision.online:8880/channel/Lucia202101vica/cRE4EWK5wNkh/595814.ts
+
+
 #EXTINF:-1 group-title="vikingotv",US: Curiosity stream HD
 http://vikingotv.club:8080/channel/user438482/37587838493/69710.ts
 #EXTINF:-1 group-title="vikingotv",US: Curiosity stream SD
