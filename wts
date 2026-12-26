@@ -1,5 +1,9 @@
 #EXTM3U
 
+#EXTINF:-1 group-title="trevonix",EN - The Odyssey - 2026 [MULTI-SUB]
+http://trevonix.cc:80/movie/3JCU63N/DYL8F24/1473666.mkv
+
+
 #EXTINF:-1 group-title="blue4K",USA: PBS 9 (KCTS) Seattle
 http://blue4k.net:8080/598248773616/728126144474/557664
 #EXTINF:-1 group-title="blue4K",USA: Sony Movie
